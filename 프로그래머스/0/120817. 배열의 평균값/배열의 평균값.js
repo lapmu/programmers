@@ -4,8 +4,9 @@ function solution(numbers) {
     // 3. 반복문 밖에서 answer에 answer/numbers.length 할당
     // 4. answer 반환
     let answer = 0;
-    for(let i = 0 ; i<numbers.length; i++){
+    let numbersLength = numbers.length;
+    for(let i = 0 ; i<numbersLength; i++){
         answer = answer + numbers[i];
     }
-    return answer/numbers.length;
+    return answer/numbersLength;
 }
