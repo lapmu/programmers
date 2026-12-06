@@ -6,7 +6,6 @@ function solution(num_list) {
         saveNum = num_list[i];
         num_list[i] = num_list[num_listLength-i-1];
         num_list[num_listLength-i-1] = saveNum;
-        console.log(num_list)
     }
     return num_list;
 }
